@@ -31,6 +31,15 @@ export function encodeParams(
 }
 
 /**
+ * Gets the base URL for the current environment.
+ */
+export function getBaseUrl(): string {
+    return typeof window !== 'undefined'
+        ? window.location.href.split('?')[0].split('#')[0].replace(/\/$/, '')
+        : 'https://params.page';
+}
+
+/**
  * Builds the full URL for the generated page.
  */
 export function buildFullUrl(
@@ -39,9 +48,7 @@ export function buildFullUrl(
     icon: string,
     fields: BuilderField[],
 ): string {
-    const base = typeof window !== 'undefined' 
-        ? window.location.href.split('?')[0].split('#')[0].replace(/\/$/, '') 
-        : 'https://params.page';
+    const base = getBaseUrl();
     const qs = encodeParams(heading, subtext, icon, fields);
     return `${base}/${qs}`;
 }

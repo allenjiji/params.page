@@ -1,5 +1,6 @@
 import { useQueryParams } from '../hooks/useQueryParams';
 import { ParamRenderer } from '../components/Renderer/ParamRenderer';
+import { getBaseUrl } from '../utils/encodeParams';
 
 /**
  * Render mode page — displays the confirmation page
@@ -18,7 +19,7 @@ export function RenderPage() {
 
             <footer className="text-center py-6">
                 <a
-                    href={window.location.origin}
+                    href={getBaseUrl()}
                     className="text-xs text-slate-600 hover:text-slate-400 transition-colors"
                 >
                     Powered by <span className="font-medium">ParamsPage</span>
