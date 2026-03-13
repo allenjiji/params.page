@@ -39,7 +39,7 @@ export function buildFullUrl(
     icon: string,
     fields: BuilderField[],
 ): string {
-    const base = typeof window !== 'undefined' ? window.location.origin : 'https://parampage.dev';
+    const base = typeof window !== 'undefined' ? window.location.origin : 'https://params.page';
     const qs = encodeParams(heading, subtext, icon, fields);
     return `${base}/${qs}`;
 }

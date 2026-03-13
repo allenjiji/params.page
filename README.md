@@ -1,19 +1,19 @@
-# ParamPage
+# ParamsPage
 
 Turn URL parameters into a beautiful confirmation page. No backend needed.
 
 ## What is this?
 
-ParamPage is a minimal developer utility that converts URL query parameters into a clean, human-readable confirmation page.
+ParamsPage is a minimal developer utility that converts URL query parameters into a clean, human-readable confirmation page.
 
-**Use case:** Your form builder or automation tool redirects to a URL — ParamPage renders that URL into a polished confirmation page instantly.
+**Use case:** Your form builder or automation tool redirects to a URL — ParamsPage renders that URL into a polished confirmation page instantly.
 
 ## Usage
 
 Redirect users to:
 
 ```
-https://parampage.dev/?h=Order%20Created&icon=✅&order_id=8293&customer=John
+https://params.page/?h=Order%20Created&icon=✅&order_id=8293&customer=John
 ```
 
 They'll see:
@@ -47,14 +47,14 @@ Keys are auto-formatted: `order_id` → **Order ID**, `customer_name` → **Cust
 
 ## Interactive Builder
 
-Visit [parampage.dev](https://parampage.dev) with no parameters to use the interactive URL builder with live preview.
+Visit [params.page](https://params.page) with no parameters to use the interactive URL builder with live preview.
 
 ## Local Development
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/parampage.git
-cd parampage
+git clone https://github.com/your-username/params.page.git
+cd params.page
 
 # Install dependencies
 npm install

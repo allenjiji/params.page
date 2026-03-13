@@ -21,7 +21,7 @@ export function RenderPage() {
                     href={window.location.origin}
                     className="text-xs text-slate-600 hover:text-slate-400 transition-colors"
                 >
-                    Powered by <span className="font-medium">ParamPage</span>
+                    Powered by <span className="font-medium">ParamsPage</span>
                 </a>
             </footer>
         </div>

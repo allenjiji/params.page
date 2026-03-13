@@ -29,7 +29,7 @@ export function BuilderPage() {
             <header className="border-b border-slate-800 px-4 py-4">
                 <div className="max-w-7xl mx-auto flex items-center gap-3">
                     <div className="text-xl font-bold text-slate-50 tracking-tight">
-                        <span className="text-emerald-400">{'{ }'}</span> ParamPage
+                        <span className="text-emerald-400">{'{ }'}</span> ParamsPage
                     </div>
                     <span className="text-xs text-slate-600 hidden sm:inline">·</span>
                     <span className="text-xs text-slate-500 hidden sm:inline">URL params → confirmation pages</span>

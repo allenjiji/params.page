@@ -1,12 +1,12 @@
-# Contributing to ParamPage
+# Contributing to ParamsPage
 
 Thanks for your interest in contributing! Here's how to get started.
 
 ## Setup
 
 ```bash
-git clone https://github.com/your-username/parampage.git
-cd parampage
+git clone https://github.com/your-username/params.page.git
+cd params.page
 npm install
 npm run dev
 ```
