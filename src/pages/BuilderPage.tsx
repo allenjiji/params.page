@@ -45,7 +45,7 @@ export function BuilderPage() {
                     </span>
                 </h1>
                 <p className="mt-4 text-base sm:text-lg text-slate-400 max-w-xl mx-auto animate-fade-in" style={{ animationDelay: '0.1s' }}>
-                    Just redirect with query params and we instantly render a beautiful success page — no backend required.
+                    Just redirect with query params and we instantly render a beautiful success page.
                 </p>
             </section>
 
